@@ -1,4 +1,6 @@
-# Roadmap
+## Roadmap
+
+See [release notes](https://github.com/majorimi/vs-reopen/blob/master/ReleaseNotes.md) here.
 
 - ToolWindow
 	- Ordering
