@@ -10,4 +10,4 @@ See [release notes](https://github.com/majorimi/vs-reopen/blob/master/ReleaseNot
 	- Save filter history
 - Remove history duplications
 - Digital sing VSIX
-- Remove last history (hotkey, menu, button)
+- Remove last closed doc. from history (hotkey, menu, button)
