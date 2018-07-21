@@ -11,4 +11,7 @@ See [release notes](https://github.com/majorimi/vs-reopen/blob/master/ReleaseNot
 - Remove history duplications
 - Digital sing VSIX
 - Remove last closed doc. from history (hotkey, menu, button)
-- Move commands from Tools to File menu?
+- **Move commands from Tools to File menu?**
+- Code improvements
+	- Cover with unit test
+	- Add diagnostic, logging
