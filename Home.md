@@ -4,12 +4,13 @@ Download from [Visual Studio Marketplace](https://marketplace.visualstudio.com/i
 For version history see [release notes](https://github.com/majorimi/vs-reopen/blob/master/ReleaseNotes.md).
 
 - ToolWindow
-	- Ordering
-	- Show doc. type Icons
+	- Ordering by clicking on header
+	- ~~Show document type Icons~~
 	- ~~Show icon for Exists or not~~
 	- VS style search textbox
+	- Save search text history
 	- Save column order, size
-	- Save filter history
+	- Locate selected document in Solution Explorer
 - Remove history duplications
 - Digital sing VSIX
 - Remove last closed doc. from history (hotkey, menu, button)
