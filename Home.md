@@ -6,7 +6,7 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 - ToolWindow
 	- Ordering
 	- Show doc. type Icons
-	- Show icon for Exists or not
+	- ~~Show icon for Exists or not~~
 	- VS style search textbox
 	- Save column order, size
 	- Save filter history
