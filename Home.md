@@ -13,7 +13,7 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 	- Locate selected document in Solution Explorer
 - Remove history duplications
 - Store closed documentation actual line
-- ~~Digital sing VSIX~~
+- Digital sing VSIX
 - Remove last closed doc. from history (hotkey, menu, button)
 - **Move commands from Tools to File menu?**
 - Code improvements
