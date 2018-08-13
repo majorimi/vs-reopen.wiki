@@ -17,5 +17,5 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 - Remove last closed doc. from history (hotkey, menu, button)
 - **Move commands from Tools to File menu?**
 - Code improvements
-	- Cover with unit test
+	- ~~Cover with unit test~~
 	- Add diagnostic, logging
