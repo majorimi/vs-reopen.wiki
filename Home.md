@@ -11,11 +11,11 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 	- Save search text history
 	- Save column sizes
 	- Locate selected document in Solution Explorer
-- Remove history duplications
+- ~~Remove history duplications~~
 - Store closed documentation actual line
 - Digital sing VSIX
-- Remove last closed doc. from history (hotkey, menu, button)
-- **Move commands from Tools to File menu?**
+- ~~Remove last closed doc. from history (hotkey, menu, button)~~
+- ~~**Move commands from Tools to File menu**~~
 - Code improvements
 	- ~~Cover with unit test~~
 	- Add diagnostic, logging
