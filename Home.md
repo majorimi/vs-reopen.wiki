@@ -18,4 +18,4 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 - ~~**Move commands from Tools to File menu**~~
 - Code improvements
 	- ~~Cover with unit test~~
-	- Add diagnostic, logging
+	- ~~Add diagnostic, logging~~
