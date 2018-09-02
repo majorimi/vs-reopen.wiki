@@ -7,11 +7,11 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 	- ~~Ordering by clicking on header~~
 	- ~~Show document type Icons~~
 	- ~~Show icon for Exists or not~~
-	- VS style search textbox
-	- Save search text history
+	- ~~VS style search textbox~~
+	- ~~Save search text history~~
 	- Save column sizes
 	- New Command button to remove all non existing document form history
-	- Match VS thanes
+	- ~~Match VS thanes~~
 	- *Locate selected document in Solution Explorer
 - ~~Remove history duplications~~
 - *Store closed documentation actual line
