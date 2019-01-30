@@ -9,7 +9,7 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 	- ~~Show icon for Exists or not~~
 	- ~~VS style search textbox~~
 	- ~~Save search text history~~
-	- Save column sizes
+	- ~~Save column sizes~~
 	- New Command button to remove all non existing document form history
 	- ~~Match VS thanes~~
 	- *Locate selected document in Solution Explorer
@@ -21,3 +21,5 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 - Code improvements
 	- ~~Cover with unit test~~
 	- ~~Add diagnostic, logging~~
+
+* Not feasible technically or legally
