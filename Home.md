@@ -10,7 +10,7 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 	- ~~VS style search textbox~~
 	- ~~Save search text history~~
 	- ~~Save column sizes~~
-	- New Command button to remove all non existing document form history
+	- ~~New Command button to remove all non existing document form history~~
 	- ~~Match VS thanes~~
 	- *Locate selected document in Solution Explorer
 - ~~Remove history duplications~~
