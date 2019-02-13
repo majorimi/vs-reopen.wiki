@@ -3,7 +3,7 @@
 Download from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=major.VSDocumentReopen).
 For version history see [release notes](https://github.com/majorimi/vs-reopen/blob/master/ReleaseNotes.md).
 
-- ToolWindow
+- Tool Window
 	- ~~Ordering by clicking on header~~
 	- ~~Show document type Icons~~
 	- ~~Show icon for Exists or not~~
@@ -13,6 +13,8 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 	- ~~New Command button to remove all non existing document form history~~
 	- ~~Match VS thanes~~
 	- *Locate selected document in Solution Explorer
+- Configuration Window
+	- add new window or use VS setting to configure: max allowed document in history number/days, in menu
 - ~~Remove history duplications~~
 - *Store closed documentation actual line
 - *Digital sing VSIX
@@ -22,4 +24,4 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 	- ~~Cover with unit test~~
 	- ~~Add diagnostic, logging~~
 
-* Not feasible technically or legally
+_* Not feasible technically or legally_
