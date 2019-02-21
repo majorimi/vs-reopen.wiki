@@ -13,8 +13,13 @@ For version history see [release notes](https://github.com/majorimi/vs-reopen/bl
 	- ~~New Command button to remove all non existing document form history~~
 	- ~~Match VS thanes~~
 	- *Locate selected document in Solution Explorer
-- Configuration Window
-	- add new window or use VS setting to configure: max allowed document in history number/days, in menu
+- Tools -> Options menu VS setting to configure and new features:
+	- max allowed number of document in history window
+	- max allowed number of document in history menu
+	- max allowed time to track documents (how many days, etc)
+	- Auto clean up NON existing files
+	- Allow track documents without solution
+	- Save document history without solution
 - ~~Remove history duplications~~
 - *Store closed documentation actual line
 - *Digital sing VSIX
